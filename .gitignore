@@ -1,0 +1,21 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Flask instance folder (usually contains your database and config files)
+instance/
+
+# Ignore SQLite database files
+*.db
+
+# Ignore virtual environment folder
+venv/
+
+# Ignore environment variable files (if you use any)
+.env
+
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore Python environment config
+pyvenv.cfg

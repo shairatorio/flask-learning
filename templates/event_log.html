@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Log</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Date & Time</th>
+            <th>Event Details</th>
+        </tr>
+    {%- for row in eventList -%}
+        <tr>
+            <td>{{ row.date }}</td>
+            <td>{{ row.event }}</td>
+        </tr>
+    {%- endfor -%}
+    </table>
+    <hr/>
+        <form method="post">
+            <title>Add event</title>
+            <label for="eventBox">Event Description</label>
+            <input type="text" id="eventBox" name="eventBox" required/>
+            <input type="submit" value="Add Event"/>
+        </form>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<html>
+<head>  
+    <!-- url_for() builds a URL dynamically using the name of a view function instead of hard-coding the URL path. -->
+    <!-- if the src is static: src="/static/script.js" -->
+    <script type="text/javascript" src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <input type="button" onclick="sayHello()" value="Say Hello">
+
+    <form action="/set_cookie" method="POST">
+        <p><h3>Enter userID: </h3></p>
+        <input type="text" name="username">
+        <input type="submit" name="Login">
+    </form>
+</body>
+</html>
